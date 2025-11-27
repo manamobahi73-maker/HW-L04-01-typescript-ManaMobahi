@@ -41,7 +41,7 @@ const EntryForm = () => {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="flex flex-col gap-4 p-6 rounded-2xl bg-white/10 backdrop-blur-lg shadow-lg w-full max-w-sm"
+      className="flex flex-col gap-4 p-4 md:p-6 rounded-2xl bg-white/10 backdrop-blur-lg shadow-lg w-full max-w-sm"
     >
       <h1 className="text-2xl font-bold text-white flex items-center gap-2 pb-4">
         <span className="text-pink-400 text-3xl">+</span> Add New Transaction

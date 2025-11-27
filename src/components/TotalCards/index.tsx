@@ -24,7 +24,7 @@ const TotalCards = () => {
   const netBalance = totalIncome - totalExpense;
 
   return (
-    <div className="w-full flex gap-4 items-stretch">
+    <div className="w-full flex flex-col md:flex-row gap-3 md:gap-4 items-stretch">
       <TotalCard
         title="Total Income"
         amount={totalIncome}

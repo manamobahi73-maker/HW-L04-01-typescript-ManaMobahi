@@ -15,10 +15,10 @@ const DashboardPage = () => {
   }, [transactions]);
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-blue-950 via-purple-900 to-black p-8 flex items-center justify-center">
-      <div className="flex flex-col gap-14 w-full max-w-5xl ">
+    <div className="min-h-screen bg-linear-to-br from-blue-950 via-purple-900 to-black p-4 md:p-8 flex items-center justify-center">
+      <div className="flex flex-col gap-6 md:gap-14 w-full max-w-7xl">
         <TotalCards />
-        <div className="flex w-full justify-between items-start gap-6">
+        <div className="flex flex-col lg:flex-row w-full justify-between items-start gap-6">
           <EntryForm />
           <TransactionList />
         </div>
